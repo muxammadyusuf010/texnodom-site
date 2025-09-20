@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TexnoDom — Контакты</title>
+  <meta name="description" content="Онлайн-баннер TexnoDom: Instagram, Telegram и телефон для связи." />
+  <style>
+    :root{
+      --bg1:#f9fafb; /* светло-серый фон */
+      --bg2:#f3f4f6;
+      --acc1:#ff6600; /* акцент */
+      --text:#1f2937;
+      --muted:#6b7280;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0; font-family:Inter, system-ui, sans-serif; color:var(--text);
+      background:linear-gradient(180deg,var(--bg1),var(--bg2));
+      display:grid; place-items:center; min-height:100vh; padding:20px;}
+    .card{width:min(720px,95vw); background:var(--card); border-radius:20px;
+      padding:28px; border:1px solid #e5e7eb; box-shadow:0 8px 20px #00000010;}
+    .header{display:flex; align-items:center; gap:16px;}
+    .avatar{width:70px; height:70px; border-radius:50%; overflow:hidden;
+      background:#e5e7eb; display:grid; place-items:center;}
+    .avatar img{width:100%; height:100%; object-fit:cover;}
+    .title{font-size:26px; font-weight:700;}
+    .subtitle{color:var(--muted); margin-top:4px;}
+    .links{margin-top:24px; display:grid; gap:14px;}
+    .btn{display:flex; align-items:center; justify-content:center; gap:10px;
+      padding:14px; border-radius:12px; background:#f3f4f6; color:var(--text);
+      text-decoration:none; font-weight:600; border:1px solid #e5e7eb; transition:.2s;}
+    .btn:hover{background:#e5e7eb;}
+    .row{display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px;}
+    .note{margin-top:16px; color:var(--muted); font-size:14px; line-height:1.5;}
+    .footer{margin-top:20px; font-size:12px; color:var(--muted); display:flex; gap:6px; flex-wrap:wrap;}
+    .footer a{color:var(--acc1); text-decoration:none;}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="header">
+      <div class="avatar">
+        <img src="texnodom-logo.png" alt="Логотип TexnoDom" onerror="this.style.display='none'">
+      </div>
+      <div>
+        <div class="title">TexnoDom — бытовая техника</div>
+        <div class="subtitle">Instagram • Telegram • Телефон</div>
+      </div>
+    </div>
+
+    <div class="links">
+      <div class="row">
+        <a class="btn" href="https://www.instagram.com/texnodomuz/" target="_blank">📸 Instagram</a>
+        <a class="btn" href="https://t.me/texnodomuz1" target="_blank">✈️ Telegram</a>
+        <a class="btn" href="tel:+998905674542">📞 Позвонить</a>
+      </div>
+    </div>
+
+    <p class="note">Баннер подходит как для телефонов, так и для ноутбуков. Подставьте ваш логотип (файл <code>texnodom-logo.png</code>), ссылки Instagram, Telegram и номер телефона.</p>
+
+    <div class="footer">
+      <span>© 2025 TexnoDom</span>
+      <span>•</span>
+      <a href="#">Политика</a>
+      <span>•</span>
+      <a href="#">Соглашение</a>
+    </div>
+  </main>
+</body>
+</html>
